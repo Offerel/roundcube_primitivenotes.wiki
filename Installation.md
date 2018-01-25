@@ -1,0 +1,4 @@
+* Extract the downloaded archive into Roundcube’s plugin directory `<roundcube>/plugins/` and rename it to `primitivenotes`.
+* copy config.inc.php.dist to `config.inc.php`
+* change `$config['notes_basepath']` and `$config['notes_folder']`. This defines, where the note files are stored. The final path is computed like `$config['notes_basepath'] + roundcube_username + $config['notes_folder']`. If $config['notes_basepath'] = '/mnt/hdd/homes/' the username is user@yourdomain.com and $config['notes_folder'] = '/files/Notes/', then the resulting path reads `/mnt/hdd/homes/user@yourdomain.com/files/Notes/`
+* Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('primitivenotes');`
