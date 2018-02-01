@@ -1,2 +1,17 @@
+### v1.1.0
+ - Only supported formats are displayed
+ - New drop-down menu for "New" command with option to select other supported formats
+ - When clicking on the "New" button itself, the standard format is used
+ - Ability to set the default format in config.in.php, if this isnt set, HTML is used
+ - CSS tweaked little bit
+ - Markdown toolbar adapted and extended
+
+### v1.0.1
+ - Fix for saving binary files
+
+### v1.1.0
+ - Several speed-up improvements are done with ajax requests.
+ - Additionally, you can now choose between CKEditor and the TinyMCE build-in to Roundcube.
+
 ### v0.0.9
  - Initial version, converted from a standalone app to a Roundcube plugin
