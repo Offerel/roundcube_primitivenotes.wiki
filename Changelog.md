@@ -1,3 +1,6 @@
+### v1.1.1
+ - Fix for button sometimes disabled in taskbar
+
 ### v1.1.0
  - Only supported formats are displayed
  - New drop-down menu for "New" command with option to select other supported formats
