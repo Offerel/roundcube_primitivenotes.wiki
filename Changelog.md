@@ -1,3 +1,6 @@
+### v1.2.0
+ - Added a new tagging system. Tags are suggested from all previous entered tags. Tags for every note are unique.
+
 ### v1.1.1
  - Fix for button sometimes disabled in taskbar
 
