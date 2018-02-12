@@ -1,3 +1,9 @@
+### v1.2.2
+ - Added dragable splitter.
+
+### v1.2.1
+ - Added check for trailing slash in paths.
+
 ### v1.2.0
  - Added a new tagging system. Tags are suggested from all previous entered tags. Tags for every note are unique.
 
