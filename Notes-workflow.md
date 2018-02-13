@@ -1,3 +1,9 @@
+# Notes on the desktop
+
+On the desktop there are quite a lot of programs with which you can edit notes in Markdown format. I personally use the program [QOwnNotes](https://github.com/pbek/QOwnNotes) on my PC. This program is available for Windows, Linux and the Mac. There are many ways to get the note files to your PC. You can synchronize them, for example with programs like [GoodSync](https://www.goodsync.com/). Or you can mount the directory with the notes directly into the system as a drive via a WebDAV share. Thus the notes always remain syncronous with PrimitivNotes.  
+
+For QOwnNotes I added a [script](https://github.com/Offerel/roundcube_primitivenotes/blob/master/helper/QOwnNotes/note-tagging.qml) in the helpers directory. With this script you can easily import the tags into QOwnNotes and attach them to your note.
+
 # Using the notes under Android
 
 Since I was faced with the problem of how to use the notes under Android, I would like to explain to you how I solved it. 
