@@ -1,3 +1,10 @@
+### v1.3.0
+* added support for yaml header
+* added yaml script for QOwnNotes
+* changed markdown editor to [inscryb-markdown-editor](https://github.com/Inscryb/inscryb-markdown-editor)
+* fixed some small bugs
+* css fixes
+
 ### v1.2.2
  - Added dragable splitter.
 
