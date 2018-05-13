@@ -14,3 +14,6 @@ Supported formats are HTML, TXT, Markdown, PDF, JPG and PNG. For the formats HTM
 
 # How are the keywords of the notes stored?
 These are saved as part of the file name of a note. In this way, the schema remains identical across all formats. The naming scheme is compatible with the format used by TagSpaces. The naming of a file is done according to the scheme <Note name><opening square bracket><List of keywords separated by blanks><closing square bracket><File name extension> Example:"New note[keyword keyword2].html".
+
+# What is a YAML header?
+A YAML header hold some metadata like information's in a file. In case for YAML support in PrimitiveNotes, it's supported only for markdownfiles. You can enable the YAML header support in the config file, if you set $config['yaml_support'] = true;. If it set to false, the old behavior is used and the tags are saved in the filename. This feature is useful when you work with other editor's like "Epsilon Notes" or "QOwnNotes". You can find more about YAML headers at http://epsilonexpert.com/e/info/tags.php?i=1
