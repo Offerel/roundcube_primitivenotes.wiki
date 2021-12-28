@@ -4,6 +4,8 @@ This is a very simple notes plugin for Roundcube. Primarily notes in HTML, Markd
 # History
 Originally, the idea for a standalone note app came from that I wanted to separate my notes from Evernote. Afterwards I ended up at TagSpaces. As TagSpace was too slow and extensive for me personally, I decided to develop my own app. This resulted in a standalone project and now this plugin for Roundcube.
 
+# [Report bugs](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/How-to-report-bugs)
+
 # [FAQ](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/FAQ)
 
 # [Changelog](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/Changelog)
