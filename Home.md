@@ -9,6 +9,6 @@ Originally, the idea for a standalone note app came from that I wanted to separa
 # [Report bugs](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/How-to-report-bugs)
 
 # [FAQ](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/FAQ)
-# [Notes WWorkflow](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/Notes-workflow)
+# [Notes Workflow](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/Notes-workflow)
 
 # [Changelog](https://codeberg.org/Offerel/roundcube_primitivenotes/wiki/Changelog)
